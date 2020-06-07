@@ -1,0 +1,1 @@
+https://s-cart.org/docs/master
